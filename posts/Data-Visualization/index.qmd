@@ -1,0 +1,29 @@
+---
+title: "Data Visualization"
+contents: posts
+author: "Audrey Duncan, Luke Butler, Brayden Lessner, Claire Thompson"
+date: 2026-04-29
+format: html
+---
+
+![](Slide1.jpg)
+
+**Association of Tennis Professionals Tennis Match Analysis - Data Visualization Project**
+
+For this project, the data set we used recorded every professional ATP tennis match played from 1990 up until 2022. Almost every recordable statistic was given for each match, which included data surrounding the match like the tournament and data about the two players, and data directly from the match like duration, serve percentages, and break points faced and saved by each player.
+
+**Question 1 - How has average match duration changed from 1990-2022?**
+
+![Interest – This question was interesting for us as we were curious about whether the duration of the games had increased or decreased since the games do not have a set time limit. Visual – Started by removing all columns but year and match length and deleting any rows with missing data to remove false information affecting the data. Created a pivot table with each year as a row and the average match length in minutes in the summation section. Copied the data into free rows and created the time series plot using the data to show how the average match length has changed over the years. Modified the color to be visually appealing and removed unnecessary clutter. Added the data points on the line to make it easier to identify points. Added axis titles and then exported the visual to PowerPoint.](Slide2.jpg)
+
+**Question 2 - Which court surface produces the highest average number of aces?**
+
+![Interest – For this, we wanted to know if the type of surface the match was played on affected the average score of the players. Visual – Started by removing all columns except for surface type and both winner and loser aces. Deleted all rows with missing information to avoid skewing data. Created a new column with the summation of winner and loser aces titled total aces. Created a pivot table with surface type in rows and average aces in the summation section. Copied the data out of the pivot table and created the bar chart using the free data. Modified the graph by changing the color to be visually appealing and removing unnecessary clutter. Added axis titles and then exported the visual to PowerPoint.](Slide3.jpg)
+
+**Question 3 - What is the distribution of player heights on the ATP Tour?**
+
+![Interest – This was interesting to us as we were unsure if there was any correlation of heights in tennis players. Visual – Started by removing all columns except for winner height and removed all rows with missing information. I then used the winner height column to create a histogram. Used 23 boxes because it showed the shape of the distribution without under or overcategorizing the data. Changed the color to be visually appealing and exported the visual to PowerPoint. Added axis titles in PowerPoint.](Slide4.jpg)
+
+**Question 4 - Is there a relationship between player ranking and double faults?**
+
+![Interest – Here, we were interested in seeing if it was possible to have double faults and still be able to win the game. Visual – Started by removing all data except for winner rank and winner double faults. Removed any rows with missing data to avoid inaccurate representation of data. Created a scatter plot using the data. Modified the graph by adding visually appealing colors and remove any unnecessary clutter. Created good axis titles and exported the visual to PowerPoint.](Slide5.jpg)

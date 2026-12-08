@@ -1,0 +1,61 @@
+---
+title: "FlightOps: Predicting Delays and Optimizing Aircraft Schedules"
+author: "Luke Butler, Brock Williams"
+date: 2026-12-07
+image: delay.png
+description: "A Java decision-support application combining machine learning and integer programming for airline operations."
+---
+
+## Project Summary & Skills Used
+
+**Course:** Computing Methods II \| University of Arkansas\
+**Teammate:** [Brock Williams](https://brockwilliamsf250.github.io/)
+
+FlightOps is a decision-support application that helps travelers estimate flight delay risk and compare historical flight options, while helping airline planners evaluate aircraft requirements. We used 2025 flight records from the [Bureau of Transportation Statistics](https://www.transtats.bts.gov/DL_SelectFields.aspx?QO_fu146_anzr=b0-gvzr&gnoyr_VQ=FGJ), narrowing more than seven million records to 319,370 scheduled flights across ten airports. After excluding cancellations and diversions, 313,688 records remained for delay prediction.
+
+The project connects two industrial engineering concepts: predictive analytics for uncertainty and operations research for efficient resource allocation.
+
+Skills practiced included:
+
+-   Java custom classes, ArrayLists, methods and CSV file input/output with OpenCSV.
+-   Random Forest classification with SMILE and binary integer programming with Google OR-Tools (SCIP).
+-   Vaadin and Spring Boot integration, input validation and presenting model results.
+-   GitHub collaboration, debugging and testing computational models.
+
+## Project Development Process
+
+Our original goal was to use historical airline data to support better flight-related decisions. We narrowed the dataset to ten airports to make the project manageable and developed the backend before integrating it into the browser interface. The final design included two advanced models and a comparison tool that reused the delay model.
+
+One challenge was preparing millions of records and selecting predictors that would be available before departure. We excluded actual arrival and departure outcomes from the model inputs and used a chronological training/testing split to evaluate later flights. Initial classification results showed that a conventional 50% threshold missed many delays, so we examined alternative thresholds and probability calibration. The final interface reports estimated probabilities instead of forcing a binary classification.
+
+For fleet planning, we had to account for airport compatibility, minimum turnaround times, time zones and overnight flights. We represented feasible connections as binary decisions and used SCIP to maximize the number of connections. We also separated backend development from the Vaadin interface and reused a single trained model to avoid retraining for every prediction.
+
+The final project met our goal of combining prediction and optimization, although flight comparison and fleet planning use historical schedules rather than live or manually entered flight lists.
+
+## Key Features or Highlights
+
+### Flight delay prediction
+
+![Delay prediction and session history.](delay.png)
+
+The user selects an airline, route, date and departure time. The Random Forest estimates the chance of arriving at least 15 minutes late using seven predictors. This allows users to explore hypothetical flights and compare estimated risk without treating the result as a guarantee. The example shows a 27.5% estimated risk for an MQ flight from XNA to CLT.
+
+### Flight comparison
+
+![Ranked historical flight alternatives.](comparison.png)
+
+Users can filter direct flights by route, date, airline, departure time, duration and risk, then rank the results by their priorities. In this example, five Delta flights from MSP to DEN are compared, with the lowest estimated risk of 18.7%. The comparison makes the prediction model more useful for evaluating alternatives.
+
+### Aircraft scheduling optimization
+
+![Optimized aircraft assignments for a daily schedule.](fleet.png)
+
+The integer programming model connects compatible flights while allowing each flight at most one predecessor and one successor. Maximizing connections minimizes the number of aircraft required. In the example, 223 American Airlines flights with a 40-minute minimum turnaround require 55 aircraft under the model assumptions. The assignment table shows how individual aircraft can serve multiple flights throughout the day.
+
+The results are limited to the selected network and historical schedules; live disruptions, aircraft types, maintenance and crew constraints are not modeled.
+
+## Reflection
+
+My main contributions were preparing and analyzing the flight data, developing and testing the backend models, and helping integrate and document the final application. I am particularly proud of the aircraft scheduling model because it applied integer programming to a realistic engineering problem and converted the solution into usable aircraft assignments.
+
+Working with Brock taught me the importance of separating computational logic from the user interface so that we could develop and test different parts of the application independently. I gained experience debugging library compatibility issues, validating model outputs and using GitHub to combine our work. I now feel more confident translating an engineering problem into a computational model and explaining the assumptions and limitations behind its results.

@@ -1,0 +1,31 @@
+---
+title: "Luke Butler"
+image: headshot.jpg
+about:
+  id: hero-heading
+  template: broadside
+  image-width: 25em
+  image-shape: rectangle
+  links:
+    - icon: envelope
+      text: Contact Me
+      href: mailto:lrb016@uark.edu
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/luke-butler-02892a3a5/
+    - icon: github
+      text: Github
+      href: https://github.com/LukeButler0506
+---
+
+I am a junior at the University of Arkansas, pursuing a degree in Industrial Engineering and Operations Analytics with an expected graduation date of May 2028. I am passionate about problem-solving, efficiency, and using data-driven approaches to improve systems and processes. Through my coursework and projects, I am developing a strong foundation in engineering principles, teamwork, and analytical thinking. I am eager to continue growing both academically and professionally while preparing for a career where I can make a meaningful impact.
+
+## Education
+
+University of Arkansas\| Fayetteville, Arkansas
+
+Bachelor of Science: Industrial Engineering and Operations Analytics
+
+August 2024 - Present
+
+------------------------------------------------------------------------

@@ -1,0 +1,114 @@
+[
+  {
+    "objectID": "resume.html",
+    "href": "resume.html",
+    "title": "Resume",
+    "section": "",
+    "text": "Download my resume (PDF)"
+  },
+  {
+    "objectID": "posts/OR-Project/index.html",
+    "href": "posts/OR-Project/index.html",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "",
+    "text": "Course: Introduction to Operations Research\nTeammate: Gray Huddleston\nThe goal of this project was to minimize the cost of distributing grocery products from a central distribution center to three retail locations in Fayetteville, Arkansas. We developed two optimization models using AMPL and CPLEX: a Traveling Salesman Problem (TSP) model and a shipping and inventory optimization model.\nThe first model determines the most cost-effective delivery route, while the second determines how much product should be ordered, stored, and shipped throughout the planning horizon while satisfying demand and operational constraints.\nOur demand estimates were derived from the USDA Weekly Retail Food Sales dataset and adjusted using population data to approximate demand in Fayetteville. Google Maps was used to determine travel distances between locations.\nThis project applies several important Industrial Engineering concepts, including supply chain optimization, transportation planning, inventory management, and mathematical programming.\nSkills Used and Developed:\n\nMathematical model formulation\nLinear and integer programming\nAMPL and CPLEX\nSupply chain and logistics analysis\nData preparation and analysis\nOptimization result interpretation\nTeamwork and problem-solving"
+  },
+  {
+    "objectID": "posts/OR-Project/index.html#project-summary-skills-used",
+    "href": "posts/OR-Project/index.html#project-summary-skills-used",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "",
+    "text": "Course: Introduction to Operations Research\nTeammate: Gray Huddleston\nThe goal of this project was to minimize the cost of distributing grocery products from a central distribution center to three retail locations in Fayetteville, Arkansas. We developed two optimization models using AMPL and CPLEX: a Traveling Salesman Problem (TSP) model and a shipping and inventory optimization model.\nThe first model determines the most cost-effective delivery route, while the second determines how much product should be ordered, stored, and shipped throughout the planning horizon while satisfying demand and operational constraints.\nOur demand estimates were derived from the USDA Weekly Retail Food Sales dataset and adjusted using population data to approximate demand in Fayetteville. Google Maps was used to determine travel distances between locations.\nThis project applies several important Industrial Engineering concepts, including supply chain optimization, transportation planning, inventory management, and mathematical programming.\nSkills Used and Developed:\n\nMathematical model formulation\nLinear and integer programming\nAMPL and CPLEX\nSupply chain and logistics analysis\nData preparation and analysis\nOptimization result interpretation\nTeamwork and problem-solving"
+  },
+  {
+    "objectID": "posts/OR-Project/index.html#project-development-process",
+    "href": "posts/OR-Project/index.html#project-development-process",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "Project Development Process",
+    "text": "Project Development Process\nOur original goal was to develop a comprehensive optimization model for distributing perishable and nonperishable products from a warehouse to approximately five retail stores. We initially planned to include ten products over an eight-week planning horizon.\nAs the project progressed, we realized that the original scope was difficult to implement given the available data and project timeline. We reduced the number of retail locations to three and focused on two grocery product categories: fruits and vegetables.\nWe separated the problem into two optimization models. The Traveling Salesman model determines the optimal delivery route, and its resulting transportation cost is used as an input to the shipping and inventory model.\n\n\n\nOverview of the two optimization models.\n\n\nOne of our biggest challenges was attempting to combine both models into a single optimization model. Differences in decision variables, sets, and constraints made the combined formulation more difficult to implement while maintaining linearity. We ultimately focused on successfully implementing and analyzing the two separate models.\nAlthough the final project was smaller in scope than originally planned, it still accomplished our primary goal of evaluating transportation and inventory decisions using operations research."
+  },
+  {
+    "objectID": "posts/OR-Project/index.html#key-features-results",
+    "href": "posts/OR-Project/index.html#key-features-results",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "Key Features & Results",
+    "text": "Key Features & Results\n\nTraveling Salesman Model\nThe Traveling Salesman model determines the minimum-cost route that starts at the distribution center, visits each of the three retail locations, and returns to the distribution center.\nBinary decision variables determine which connections are included in the route. Subtour elimination constraints ensure that the solution forms one continuous route rather than multiple disconnected routes.\nThe resulting route cost is then used in the shipping and inventory model.\n\n\nShipping and Inventory Optimization\nThe second model determines product ordering, shipping, and inventory quantities throughout the planning horizon.\nThe objective is to minimize the total cost of purchasing, transporting, and storing products while satisfying retail demand, truck capacity, and product freshness requirements.\nThis model demonstrates how mathematical programming can help coordinate inventory and transportation decisions rather than treating them as independent problems.\n\n\nOptimization Results\n\n\n\nOptimal delivery route and cost breakdown for the two optimization models.\n\n\nThe optimal delivery route covers 14.7 miles at a cost of $29.25 per trip. The shipping and inventory model satisfied all demand over the three-week planning horizon, distributing 496,903 units at a total modeled cost of $101,244.18.\nAn interesting result was that the model selected zero inventory holding at the distribution center. This demonstrated how the cost assumptions and constraints influence the optimal solution.\nWe also evaluated the effect of accounting for whole truck trips rather than fractional transportation costs. This helped illustrate the difference between a simplified mathematical model and its practical implementation."
+  },
+  {
+    "objectID": "posts/OR-Project/index.html#individual-reflection",
+    "href": "posts/OR-Project/index.html#individual-reflection",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "Individual Reflection",
+    "text": "Individual Reflection\nMy primary contributions to this project were implementing our mathematical models in AMPL and interpreting the optimization results. I also helped establish the initial modeling approach and contributed to the formulation and refinement of our models. Gray primarily focused on data collection and preparation and took the lead in developing the mathematical formulations. Throughout the project, we worked together to address modeling challenges, refine our approach, and ensure our final solutions aligned with our project objectives.\nOne of the biggest things I learned was how difficult it can be to translate a real-world problem into a mathematical model. Throughout the project, we had to simplify our original idea, adjust constraints, and make assumptions based on the data available to us.\nAttempting to combine our two models also helped me better understand the importance of maintaining linearity and properly connecting decision variables and constraints.\nI am particularly proud of implementing our two models in AMPL and using their results to better understand the relationship between transportation, procurement, and inventory costs. When our model returned zero inventory holding costs, we had to consider why that solution was optimal under our assumptions rather than simply accepting the result.\nThis project helped me become more confident in developing optimization models, troubleshooting AMPL code, and interpreting solutions in a practical engineering context. It also reinforced the importance of teamwork and recognizing when a problem needs to be simplified to produce meaningful results."
+  },
+  {
+    "objectID": "posts/OR-Project/index.html#project-resources",
+    "href": "posts/OR-Project/index.html#project-resources",
+    "title": "Modeling Retail Distribution Costs",
+    "section": "Project Resources",
+    "text": "Project Resources\n\nFinal Project Presentation\nFinal Project Documentation"
+  },
+  {
+    "objectID": "posts/Data-Visualization/index.html",
+    "href": "posts/Data-Visualization/index.html",
+    "title": "Data Visualization",
+    "section": "",
+    "text": "Association of Tennis Professionals Tennis Match Analysis - Data Visualization Project\nFor this project, the data set we used recorded every professional ATP tennis match played from 1990 up until 2022. Almost every recordable statistic was given for each match, which included data surrounding the match like the tournament and data about the two players, and data directly from the match like duration, serve percentages, and break points faced and saved by each player.\nQuestion 1 - How has average match duration changed from 1990-2022?\n\n\n\nInterest – This question was interesting for us as we were curious about whether the duration of the games had increased or decreased since the games do not have a set time limit. Visual – Started by removing all columns but year and match length and deleting any rows with missing data to remove false information affecting the data. Created a pivot table with each year as a row and the average match length in minutes in the summation section. Copied the data into free rows and created the time series plot using the data to show how the average match length has changed over the years. Modified the color to be visually appealing and removed unnecessary clutter. Added the data points on the line to make it easier to identify points. Added axis titles and then exported the visual to PowerPoint.\n\n\nQuestion 2 - Which court surface produces the highest average number of aces?\n\n\n\nInterest – For this, we wanted to know if the type of surface the match was played on affected the average score of the players. Visual – Started by removing all columns except for surface type and both winner and loser aces. Deleted all rows with missing information to avoid skewing data. Created a new column with the summation of winner and loser aces titled total aces. Created a pivot table with surface type in rows and average aces in the summation section. Copied the data out of the pivot table and created the bar chart using the free data. Modified the graph by changing the color to be visually appealing and removing unnecessary clutter. Added axis titles and then exported the visual to PowerPoint.\n\n\nQuestion 3 - What is the distribution of player heights on the ATP Tour?\n\n\n\nInterest – This was interesting to us as we were unsure if there was any correlation of heights in tennis players. Visual – Started by removing all columns except for winner height and removed all rows with missing information. I then used the winner height column to create a histogram. Used 23 boxes because it showed the shape of the distribution without under or overcategorizing the data. Changed the color to be visually appealing and exported the visual to PowerPoint. Added axis titles in PowerPoint.\n\n\nQuestion 4 - Is there a relationship between player ranking and double faults?\n\n\n\nInterest – Here, we were interested in seeing if it was possible to have double faults and still be able to win the game. Visual – Started by removing all data except for winner rank and winner double faults. Removed any rows with missing data to avoid inaccurate representation of data. Created a scatter plot using the data. Modified the graph by adding visually appealing colors and remove any unnecessary clutter. Created good axis titles and exported the visual to PowerPoint."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Luke Butler",
+    "section": "",
+    "text": "I am a junior at the University of Arkansas, pursuing a degree in Industrial Engineering and Operations Analytics with an expected graduation date of May 2028. I am passionate about problem-solving, efficiency, and using data-driven approaches to improve systems and processes. Through my coursework and projects, I am developing a strong foundation in engineering principles, teamwork, and analytical thinking. I am eager to continue growing both academically and professionally while preparing for a career where I can make a meaningful impact."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Luke Butler",
+    "section": "Education",
+    "text": "Education\nUniversity of Arkansas| Fayetteville, Arkansas\nBachelor of Science: Industrial Engineering and Operations Analytics\nAugust 2024 - Present"
+  },
+  {
+    "objectID": "posts/FlightOps/index.html",
+    "href": "posts/FlightOps/index.html",
+    "title": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules",
+    "section": "",
+    "text": "Course: Computing Methods II | University of Arkansas\nTeammate: Brock Williams\nFlightOps is a decision-support application that helps travelers estimate flight delay risk and compare historical flight options, while helping airline planners evaluate aircraft requirements. We used 2025 flight records from the Bureau of Transportation Statistics, narrowing more than seven million records to 319,370 scheduled flights across ten airports. After excluding cancellations and diversions, 313,688 records remained for delay prediction.\nThe project connects two industrial engineering concepts: predictive analytics for uncertainty and operations research for efficient resource allocation.\nSkills practiced included:\n\nJava custom classes, ArrayLists, methods and CSV file input/output with OpenCSV.\nRandom Forest classification with SMILE and binary integer programming with Google OR-Tools (SCIP).\nVaadin and Spring Boot integration, input validation and presenting model results.\nGitHub collaboration, debugging and testing computational models."
+  },
+  {
+    "objectID": "posts/FlightOps/index.html#project-summary-skills-used",
+    "href": "posts/FlightOps/index.html#project-summary-skills-used",
+    "title": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules",
+    "section": "",
+    "text": "Course: Computing Methods II | University of Arkansas\nTeammate: Brock Williams\nFlightOps is a decision-support application that helps travelers estimate flight delay risk and compare historical flight options, while helping airline planners evaluate aircraft requirements. We used 2025 flight records from the Bureau of Transportation Statistics, narrowing more than seven million records to 319,370 scheduled flights across ten airports. After excluding cancellations and diversions, 313,688 records remained for delay prediction.\nThe project connects two industrial engineering concepts: predictive analytics for uncertainty and operations research for efficient resource allocation.\nSkills practiced included:\n\nJava custom classes, ArrayLists, methods and CSV file input/output with OpenCSV.\nRandom Forest classification with SMILE and binary integer programming with Google OR-Tools (SCIP).\nVaadin and Spring Boot integration, input validation and presenting model results.\nGitHub collaboration, debugging and testing computational models."
+  },
+  {
+    "objectID": "posts/FlightOps/index.html#project-development-process",
+    "href": "posts/FlightOps/index.html#project-development-process",
+    "title": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules",
+    "section": "Project Development Process",
+    "text": "Project Development Process\nOur original goal was to use historical airline data to support better flight-related decisions. We narrowed the dataset to ten airports to make the project manageable and developed the backend before integrating it into the browser interface. The final design included two advanced models and a comparison tool that reused the delay model.\nOne challenge was preparing millions of records and selecting predictors that would be available before departure. We excluded actual arrival and departure outcomes from the model inputs and used a chronological training/testing split to evaluate later flights. Initial classification results showed that a conventional 50% threshold missed many delays, so we examined alternative thresholds and probability calibration. The final interface reports estimated probabilities instead of forcing a binary classification.\nFor fleet planning, we had to account for airport compatibility, minimum turnaround times, time zones and overnight flights. We represented feasible connections as binary decisions and used SCIP to maximize the number of connections. We also separated backend development from the Vaadin interface and reused a single trained model to avoid retraining for every prediction.\nThe final project met our goal of combining prediction and optimization, although flight comparison and fleet planning use historical schedules rather than live or manually entered flight lists."
+  },
+  {
+    "objectID": "posts/FlightOps/index.html#key-features-or-highlights",
+    "href": "posts/FlightOps/index.html#key-features-or-highlights",
+    "title": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules",
+    "section": "Key Features or Highlights",
+    "text": "Key Features or Highlights\n\nFlight delay prediction\n\n\n\nDelay prediction and session history.\n\n\nThe user selects an airline, route, date and departure time. The Random Forest estimates the chance of arriving at least 15 minutes late using seven predictors. This allows users to explore hypothetical flights and compare estimated risk without treating the result as a guarantee. The example shows a 27.5% estimated risk for an MQ flight from XNA to CLT.\n\n\nFlight comparison\n\n\n\nRanked historical flight alternatives.\n\n\nUsers can filter direct flights by route, date, airline, departure time, duration and risk, then rank the results by their priorities. In this example, five Delta flights from MSP to DEN are compared, with the lowest estimated risk of 18.7%. The comparison makes the prediction model more useful for evaluating alternatives.\n\n\nAircraft scheduling optimization\n\n\n\nOptimized aircraft assignments for a daily schedule.\n\n\nThe integer programming model connects compatible flights while allowing each flight at most one predecessor and one successor. Maximizing connections minimizes the number of aircraft required. In the example, 223 American Airlines flights with a 40-minute minimum turnaround require 55 aircraft under the model assumptions. The assignment table shows how individual aircraft can serve multiple flights throughout the day.\nThe results are limited to the selected network and historical schedules; live disruptions, aircraft types, maintenance and crew constraints are not modeled."
+  },
+  {
+    "objectID": "posts/FlightOps/index.html#reflection",
+    "href": "posts/FlightOps/index.html#reflection",
+    "title": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules",
+    "section": "Reflection",
+    "text": "Reflection\nMy main contributions were preparing and analyzing the flight data, developing and testing the backend models, and helping integrate and document the final application. I am particularly proud of the aircraft scheduling model because it applied integer programming to a realistic engineering problem and converted the solution into usable aircraft assignments.\nWorking with Brock taught me the importance of separating computational logic from the user interface so that we could develop and test different parts of the application independently. I gained experience debugging library compatibility issues, validating model outputs and using GitHub to combine our work. I now feel more confident translating an engineering problem into a computational model and explaining the assumptions and limitations behind its results."
+  },
+  {
+    "objectID": "projects.html",
+    "href": "projects.html",
+    "title": "Projects",
+    "section": "",
+    "text": "FlightOps: Predicting Delays and Optimizing Aircraft Schedules\n\n\nA Java decision-support application combining machine learning and integer programming for airline operations.\n\n\n\nLuke Butler, Brock Williams\n\n\nDec 7, 2026\n\n\n\n\n\n\n\n\n\n\n\n\n\nModeling Retail Distribution Costs\n\n\nOptimizing transportation and inventory decisions using operations research.\n\n\n\nLuke Butler, Gray Huddleston\n\n\nDec 3, 2026\n\n\n\n\n\n\n\n\n\n\n\nData Visualization\n\n\n\n\n\n\nAudrey Duncan, Luke Butler, Brayden Lessner, Claire Thompson\n\n\nApr 29, 2026\n\n\n\n\n\n\nNo matching items"
+  }
+]

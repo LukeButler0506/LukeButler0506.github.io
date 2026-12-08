@@ -1,0 +1,91 @@
+---
+title: "Modeling Retail Distribution Costs"
+description: "Optimizing transportation and inventory decisions using operations research."
+author: "Luke Butler, Gray Huddleston"
+date: "2026-12-03"
+categories: [Operations Research, AMPL, Supply Chain, Optimization]
+image: "distribution.png"
+---
+
+## Project Summary & Skills Used
+
+**Course:** Introduction to Operations Research
+
+**Teammate:** Gray Huddleston
+
+The goal of this project was to minimize the cost of distributing grocery products from a central distribution center to three retail locations in Fayetteville, Arkansas. We developed two optimization models using AMPL and CPLEX: a Traveling Salesman Problem (TSP) model and a shipping and inventory optimization model.
+
+The first model determines the most cost-effective delivery route, while the second determines how much product should be ordered, stored, and shipped throughout the planning horizon while satisfying demand and operational constraints.
+
+Our demand estimates were derived from the USDA Weekly Retail Food Sales dataset and adjusted using population data to approximate demand in Fayetteville. Google Maps was used to determine travel distances between locations.
+
+This project applies several important Industrial Engineering concepts, including supply chain optimization, transportation planning, inventory management, and mathematical programming.
+
+**Skills Used and Developed:**
+
+-   Mathematical model formulation
+-   Linear and integer programming
+-   AMPL and CPLEX
+-   Supply chain and logistics analysis
+-   Data preparation and analysis
+-   Optimization result interpretation
+-   Teamwork and problem-solving
+
+## Project Development Process
+
+Our original goal was to develop a comprehensive optimization model for distributing perishable and nonperishable products from a warehouse to approximately five retail stores. We initially planned to include ten products over an eight-week planning horizon.
+
+As the project progressed, we realized that the original scope was difficult to implement given the available data and project timeline. We reduced the number of retail locations to three and focused on two grocery product categories: fruits and vegetables.
+
+We separated the problem into two optimization models. The Traveling Salesman model determines the optimal delivery route, and its resulting transportation cost is used as an input to the shipping and inventory model.
+
+![Overview of the two optimization models.](distribution.png)
+
+One of our biggest challenges was attempting to combine both models into a single optimization model. Differences in decision variables, sets, and constraints made the combined formulation more difficult to implement while maintaining linearity. We ultimately focused on successfully implementing and analyzing the two separate models.
+
+Although the final project was smaller in scope than originally planned, it still accomplished our primary goal of evaluating transportation and inventory decisions using operations research.
+
+## Key Features & Results
+
+### Traveling Salesman Model
+
+The Traveling Salesman model determines the minimum-cost route that starts at the distribution center, visits each of the three retail locations, and returns to the distribution center.
+
+Binary decision variables determine which connections are included in the route. Subtour elimination constraints ensure that the solution forms one continuous route rather than multiple disconnected routes.
+
+The resulting route cost is then used in the shipping and inventory model.
+
+### Shipping and Inventory Optimization
+
+The second model determines product ordering, shipping, and inventory quantities throughout the planning horizon.
+
+The objective is to minimize the total cost of purchasing, transporting, and storing products while satisfying retail demand, truck capacity, and product freshness requirements.
+
+This model demonstrates how mathematical programming can help coordinate inventory and transportation decisions rather than treating them as independent problems.
+
+### Optimization Results
+
+![Optimal delivery route and cost breakdown for the two optimization models.](results.png)
+
+The optimal delivery route covers 14.7 miles at a cost of \$29.25 per trip. The shipping and inventory model satisfied all demand over the three-week planning horizon, distributing 496,903 units at a total modeled cost of \$101,244.18.
+
+An interesting result was that the model selected zero inventory holding at the distribution center. This demonstrated how the cost assumptions and constraints influence the optimal solution.
+
+We also evaluated the effect of accounting for whole truck trips rather than fractional transportation costs. This helped illustrate the difference between a simplified mathematical model and its practical implementation.
+
+## Individual Reflection
+
+My primary contributions to this project were implementing our mathematical models in AMPL and interpreting the optimization results. I also helped establish the initial modeling approach and contributed to the formulation and refinement of our models. Gray primarily focused on data collection and preparation and took the lead in developing the mathematical formulations. Throughout the project, we worked together to address modeling challenges, refine our approach, and ensure our final solutions aligned with our project objectives.
+
+One of the biggest things I learned was how difficult it can be to translate a real-world problem into a mathematical model. Throughout the project, we had to simplify our original idea, adjust constraints, and make assumptions based on the data available to us.
+
+Attempting to combine our two models also helped me better understand the importance of maintaining linearity and properly connecting decision variables and constraints.
+
+I am particularly proud of implementing our two models in AMPL and using their results to better understand the relationship between transportation, procurement, and inventory costs. When our model returned zero inventory holding costs, we had to consider why that solution was optimal under our assumptions rather than simply accepting the result.
+
+This project helped me become more confident in developing optimization models, troubleshooting AMPL code, and interpreting solutions in a practical engineering context. It also reinforced the importance of teamwork and recognizing when a problem needs to be simplified to produce meaningful results.
+
+## Project Resources
+
+-   [Final Project Presentation](presentation.pdf)
+-   [Final Project Documentation](documentation.pdf)

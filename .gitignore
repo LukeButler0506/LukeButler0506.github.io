@@ -1,0 +1,8 @@
+.quarto/
+.Rproj.user/
+.Rhistory
+.RData
+_freeze/
+
+/.quarto/
+**/*.quarto_ipynb

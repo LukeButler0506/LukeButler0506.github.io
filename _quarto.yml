@@ -1,0 +1,26 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - resume.pdf
+
+website:
+  title: "Luke Butler"
+  navbar:
+    left:
+      - text: Home
+        href: index.qmd
+      - text: Projects
+        href: projects.qmd
+      - text: Resume
+        href: resume.qmd
+    right:
+      - icon: github
+        href: https://github.com/LukeButler0506
+      - icon: linkedin
+        href: https://www.linkedin.com/in/luke-butler-02892a3a5/
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+editor: visual

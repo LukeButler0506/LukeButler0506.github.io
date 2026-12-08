@@ -1,0 +1,6 @@
+ .navbar { background: #17334a; }
+.navbar .nav-link, .navbar-brand { color: #fff !important; }
+body { color: #243449; }
+h1,h2,h3 { color: #17334a; }
+.quarto-grid-item { border-radius: 10px; overflow: hidden; }
+figure img { border: 1px solid #dce3ea; border-radius: 6px; }
