@@ -11,7 +11,7 @@ image: "distribution.png"
 
 **Course:** Introduction to Operations Research
 
-**Teammate:** Gray Huddleston
+**Teammate:** [Gray Huddleston](https://ghuddleston05.quarto.pub/gray-huddleston-e-portfolio/)
 
 The goal of this project was to minimize the cost of distributing grocery products from a central distribution center to three retail locations in Fayetteville, Arkansas. We developed two optimization models using AMPL and CPLEX: a Traveling Salesman Problem (TSP) model and a shipping and inventory optimization model.
 
